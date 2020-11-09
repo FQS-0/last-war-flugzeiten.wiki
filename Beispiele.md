@@ -1,3 +1,5 @@
+## Beispiele
+
 ### Flugzeiten
 
 Entfernung | nuk  20% | nuk  60% | nuk 100% | nuk 130% | nuk 160% 
@@ -42,112 +44,112 @@ Entfernung | gty  20% | gty  60% | gty 100% | gty 130% | gty 160%
 
 Entfernung | nuk  20% | nuk  60% | nuk 100% | nuk 130% | nuk 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |    10 Fo |    18 Fo |    23 Fo |    27 Fo |    30 Fo
-  5 su     |    15 Fo |    41 Fo |    53 Fo |    60 Fo |    67 Fo
- 10 su     |    15 Fo |    45 Fo |    75 Fo |    85 Fo |    94 Fo
- 20 su     |    15 Fo |    45 Fo |    75 Fo |    97 Fo |   120 Fo
- 50 su     |    15 Fo |    45 Fo |    75 Fo |    97 Fo |   120 Fo
+  1 su     |     4 Fo |     7 Fo |     9 Fo |    10 Fo |    12 Fo
+  5 su     |     6 Fo |    16 Fo |    21 Fo |    24 Fo |    26 Fo
+ 10 su     |     6 Fo |    18 Fo |    30 Fo |    34 Fo |    37 Fo
+ 20 su     |     6 Fo |    18 Fo |    30 Fo |    39 Fo |    48 Fo
+ 50 su     |     6 Fo |    18 Fo |    30 Fo |    39 Fo |    48 Fo
 
 Entfernung | ion  20% | ion  60% | ion 100% | ion 130% | ion 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |     1 Fo |     3 Fo |     4 Fo |     4 Fo |     5 Fo
-  5 su     |     4 Fo |     7 Fo |     9 Fo |    10 Fo |    11 Fo
- 10 su     |     6 Fo |    10 Fo |    13 Fo |    15 Fo |    16 Fo
- 20 su     |     6 Fo |    14 Fo |    18 Fo |    21 Fo |    23 Fo
- 50 su     |     6 Fo |    18 Fo |    30 Fo |    34 Fo |    37 Fo
+  1 su     |     0 Fo |     1 Fo |     1 Fo |     1 Fo |     2 Fo
+  5 su     |     1 Fo |     2 Fo |     3 Fo |     4 Fo |     4 Fo
+ 10 su     |     2 Fo |     4 Fo |     5 Fo |     6 Fo |     6 Fo
+ 20 su     |     2 Fo |     5 Fo |     7 Fo |     8 Fo |     9 Fo
+ 50 su     |     2 Fo |     7 Fo |    12 Fo |    13 Fo |    15 Fo
 
 Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |    16 Fo |    29 Fo |    37 Fo |    43 Fo |    48 Fo
-  5 su     |    37 Fo |    65 Fo |    84 Fo |    96 Fo |   107 Fo
- 10 su     |    53 Fo |    92 Fo |   120 Fo |   136 Fo |   151 Fo
- 20 su     |    56 Fo |   131 Fo |   169 Fo |   193 Fo |   214 Fo
- 50 su     |    59 Fo |   177 Fo |   268 Fo |   305 Fo |   339 Fo
+  1 su     |     8 Fo |    14 Fo |    18 Fo |    21 Fo |    24 Fo
+  5 su     |    18 Fo |    32 Fo |    42 Fo |    48 Fo |    53 Fo
+ 10 su     |    26 Fo |    46 Fo |    60 Fo |    68 Fo |    75 Fo
+ 20 su     |    29 Fo |    65 Fo |    84 Fo |    96 Fo |   107 Fo
+ 50 su     |    29 Fo |    89 Fo |   134 Fo |   152 Fo |   169 Fo
 
 Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
 -----------|----------|----------|----------|----------|----------
- 1000 su   |   130 Fo |   390 Fo |   651 Fo |   847 Fo |  1042 Fo
- 1732 su   |   185 Fo |   555 Fo |   926 Fo |  1203 Fo |  1481 Fo
- 2000 su   |   205 Fo |   615 Fo |  1026 Fo |  1334 Fo |  1642 Fo
+ 1000 su   |    44 Fo |   132 Fo |   220 Fo |   286 Fo |   352 Fo
+ 1732 su   |    55 Fo |   165 Fo |   275 Fo |   357 Fo |   440 Fo
+ 2000 su   |    59 Fo |   177 Fo |   295 Fo |   383 Fo |   472 Fo
 
 Entfernung | gty  20% | gty  60% | gty 100% | gty 130% | gty 160% 
 -----------|----------|----------|----------|----------|----------
- 1000 su   |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo
- 1732 su   |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo
- 2000 su   |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo |  1500 Fo
+ 1000 su   |   300 Fo |   300 Fo |   300 Fo |   300 Fo |   300 Fo
+ 1732 su   |   300 Fo |   300 Fo |   300 Fo |   300 Fo |   300 Fo
+ 2000 su   |   300 Fo |   300 Fo |   300 Fo |   300 Fo |   300 Fo
 
 #### Mittleres Schiff (7000btns)
 
 Entfernung | nuk  20% | nuk  60% | nuk 100% | nuk 130% | nuk 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |    49 Fo |    85 Fo |   110 Fo |   126 Fo |   140 Fo
-  5 su     |    70 Fo |   191 Fo |   247 Fo |   282 Fo |   313 Fo
- 10 su     |    70 Fo |   210 Fo |   350 Fo |   399 Fo |   442 Fo
- 20 su     |    70 Fo |   210 Fo |   350 Fo |   455 Fo |   560 Fo
- 50 su     |    70 Fo |   210 Fo |   350 Fo |   455 Fo |   560 Fo
+  1 su     |    19 Fo |    34 Fo |    44 Fo |    50 Fo |    56 Fo
+  5 su     |    28 Fo |    76 Fo |    98 Fo |   112 Fo |   125 Fo
+ 10 su     |    28 Fo |    84 Fo |   140 Fo |   159 Fo |   177 Fo
+ 20 su     |    28 Fo |    84 Fo |   140 Fo |   182 Fo |   224 Fo
+ 50 su     |    28 Fo |    84 Fo |   140 Fo |   182 Fo |   224 Fo
 
 Entfernung | ion  20% | ion  60% | ion 100% | ion 130% | ion 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |     8 Fo |    15 Fo |    19 Fo |    22 Fo |    25 Fo
-  5 su     |    19 Fo |    34 Fo |    44 Fo |    50 Fo |    55 Fo
- 10 su     |    28 Fo |    48 Fo |    62 Fo |    71 Fo |    79 Fo
- 20 su     |    28 Fo |    68 Fo |    88 Fo |   100 Fo |   111 Fo
- 50 su     |    28 Fo |    84 Fo |   140 Fo |   159 Fo |   177 Fo
+  1 su     |     3 Fo |     6 Fo |     7 Fo |     9 Fo |    10 Fo
+  5 su     |     7 Fo |    13 Fo |    17 Fo |    20 Fo |    22 Fo
+ 10 su     |    11 Fo |    19 Fo |    25 Fo |    28 Fo |    31 Fo
+ 20 su     |    11 Fo |    27 Fo |    35 Fo |    40 Fo |    44 Fo
+ 50 su     |    11 Fo |    33 Fo |    56 Fo |    63 Fo |    70 Fo
 
 Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
 -----------|----------|----------|----------|----------|----------
-  1 su     |    79 Fo |   137 Fo |   177 Fo |   201 Fo |   224 Fo
-  5 su     |   177 Fo |   306 Fo |   395 Fo |   451 Fo |   500 Fo
- 10 su     |   250 Fo |   433 Fo |   560 Fo |   638 Fo |   708 Fo
- 20 su     |   265 Fo |   613 Fo |   791 Fo |   902 Fo |  1001 Fo
- 50 su     |   275 Fo |   826 Fo |  1252 Fo |  1427 Fo |  1583 Fo
+  1 su     |    39 Fo |    68 Fo |    88 Fo |   100 Fo |   112 Fo
+  5 su     |    88 Fo |   153 Fo |   197 Fo |   225 Fo |   250 Fo
+ 10 su     |   125 Fo |   216 Fo |   280 Fo |   319 Fo |   354 Fo
+ 20 su     |   137 Fo |   306 Fo |   395 Fo |   451 Fo |   500 Fo
+ 50 su     |   139 Fo |   417 Fo |   626 Fo |   713 Fo |   791 Fo
 
 Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
 -----------|----------|----------|----------|----------|----------
- 1000 su   |   608 Fo |  1824 Fo |  3040 Fo |  3952 Fo |  4865 Fo
- 1732 su   |   864 Fo |  2592 Fo |  4321 Fo |  5618 Fo |  6914 Fo
- 2000 su   |   958 Fo |  2874 Fo |  4790 Fo |  6227 Fo |  7665 Fo
+ 1000 su   |   205 Fo |   616 Fo |  1028 Fo |  1336 Fo |  1645 Fo
+ 1732 su   |   256 Fo |   770 Fo |  1284 Fo |  1669 Fo |  2054 Fo
+ 2000 su   |   275 Fo |   826 Fo |  1378 Fo |  1791 Fo |  2205 Fo
+
+Entfernung | gty  20% | gty  60% | gty 100% | gty 130% | gty 160% 
+-----------|----------|----------|----------|----------|----------
+ 1000 su   |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo
+ 1732 su   |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo
+ 2000 su   |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo |  1400 Fo
+
+#### Schweres Schiff (35000btns)
+
+Entfernung | nuk  20% | nuk  60% | nuk 100% | nuk 130% | nuk 160% 
+-----------|----------|----------|----------|----------|----------
+  1 su     |    98 Fo |   171 Fo |   221 Fo |   252 Fo |   280 Fo
+  5 su     |   140 Fo |   383 Fo |   494 Fo |   564 Fo |   626 Fo
+ 10 su     |   140 Fo |   420 Fo |   700 Fo |   798 Fo |   885 Fo
+ 20 su     |   140 Fo |   420 Fo |   700 Fo |   910 Fo |  1120 Fo
+ 50 su     |   140 Fo |   420 Fo |   700 Fo |   910 Fo |  1120 Fo
+
+Entfernung | ion  20% | ion  60% | ion 100% | ion 130% | ion 160% 
+-----------|----------|----------|----------|----------|----------
+  1 su     |    17 Fo |    30 Fo |    39 Fo |    45 Fo |    50 Fo
+  5 su     |    39 Fo |    68 Fo |    88 Fo |   100 Fo |   111 Fo
+ 10 su     |    56 Fo |    96 Fo |   125 Fo |   142 Fo |   158 Fo
+ 20 su     |    56 Fo |   137 Fo |   177 Fo |   201 Fo |   223 Fo
+ 50 su     |    56 Fo |   168 Fo |   280 Fo |   319 Fo |   354 Fo
+
+Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
+-----------|----------|----------|----------|----------|----------
+  1 su     |   197 Fo |   342 Fo |   442 Fo |   504 Fo |   560 Fo
+  5 su     |   442 Fo |   766 Fo |   989 Fo |  1128 Fo |  1252 Fo
+ 10 su     |   626 Fo |  1084 Fo |  1400 Fo |  1596 Fo |  1770 Fo
+ 20 su     |   685 Fo |  1533 Fo |  1979 Fo |  2257 Fo |  2504 Fo
+ 50 su     |   695 Fo |  2086 Fo |  3130 Fo |  3569 Fo |  3959 Fo
+
+Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
+-----------|----------|----------|----------|----------|----------
+ 1000 su   |  1028 Fo |  3084 Fo |  5140 Fo |  6682 Fo |  8225 Fo
+ 1732 su   |  1284 Fo |  3852 Fo |  6421 Fo |  8348 Fo | 10274 Fo
+ 2000 su   |  1378 Fo |  4134 Fo |  6890 Fo |  8957 Fo | 11025 Fo
 
 Entfernung | gty  20% | gty  60% | gty 100% | gty 130% | gty 160% 
 -----------|----------|----------|----------|----------|----------
  1000 su   |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo
  1732 su   |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo
  2000 su   |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo |  7000 Fo
-
-#### Schweres Schiff (35000btns)
-
-Entfernung | nuk  20% | nuk  60% | nuk 100% | nuk 130% | nuk 160% 
------------|----------|----------|----------|----------|----------
-  1 su     |   247 Fo |   428 Fo |   553 Fo |   630 Fo |   700 Fo
-  5 su     |   350 Fo |   958 Fo |  1237 Fo |  1410 Fo |  1565 Fo
- 10 su     |   350 Fo |  1050 Fo |  1750 Fo |  1995 Fo |  2213 Fo
- 20 su     |   350 Fo |  1050 Fo |  1750 Fo |  2275 Fo |  2800 Fo
- 50 su     |   350 Fo |  1050 Fo |  1750 Fo |  2275 Fo |  2800 Fo
-
-Entfernung | ion  20% | ion  60% | ion 100% | ion 130% | ion 160% 
------------|----------|----------|----------|----------|----------
-  1 su     |    44 Fo |    76 Fo |    98 Fo |   112 Fo |   125 Fo
-  5 su     |    98 Fo |   171 Fo |   221 Fo |   252 Fo |   279 Fo
- 10 su     |   140 Fo |   242 Fo |   313 Fo |   356 Fo |   395 Fo
- 20 su     |   140 Fo |   342 Fo |   442 Fo |   504 Fo |   559 Fo
- 50 su     |   140 Fo |   420 Fo |   700 Fo |   798 Fo |   885 Fo
-
-Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
------------|----------|----------|----------|----------|----------
-  1 su     |   395 Fo |   685 Fo |   885 Fo |  1009 Fo |  1120 Fo
-  5 su     |   885 Fo |  1533 Fo |  1979 Fo |  2257 Fo |  2504 Fo
- 10 su     |  1252 Fo |  2168 Fo |  2800 Fo |  3192 Fo |  3541 Fo
- 20 su     |  1325 Fo |  3067 Fo |  3959 Fo |  4514 Fo |  5008 Fo
- 50 su     |  1378 Fo |  4134 Fo |  6260 Fo |  7138 Fo |  7919 Fo
-
-Entfernung | hyp  20% | hyp  60% | hyp 100% | hyp 130% | hyp 160% 
------------|----------|----------|----------|----------|----------
- 1000 su   |  3040 Fo |  9121 Fo | 15203 Fo | 19764 Fo | 24325 Fo
- 1732 su   |  4321 Fo | 12964 Fo | 21608 Fo | 28090 Fo | 34573 Fo
- 2000 su   |  4790 Fo | 14371 Fo | 23953 Fo | 31139 Fo | 38325 Fo
-
-Entfernung | gty  20% | gty  60% | gty 100% | gty 130% | gty 160% 
------------|----------|----------|----------|----------|----------
- 1000 su   | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo
- 1732 su   | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo
- 2000 su   | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo | 35000 Fo
